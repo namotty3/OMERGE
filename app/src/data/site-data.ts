@@ -148,11 +148,12 @@ export const pastLives: PastLive[] = [
     venue: "神戸クラブ月世界",
     image: "/assets/live/live-20260927.jpg",
     setlist: [
-      "火の鳥 / FANATIC◇CRISIS",
-      "タッチ / Raphael",
-      "MISCAST / hide",
-      "With-you / La'cryma Christi",
       "ヴェル・エール〜空白の瞬間の中で〜 / MALICE MIZER",
+      "MISCAST / hide",
+      "タッチ / Raphael",
+      "火の鳥 / FANATIC◇CRISIS",
+      "With-you / La'cryma Christi",
+      "Melty Love / SHAZNA",
     ],
     photos: [
       "/assets/live-gallery/bar-shield-10th/01.jpg",
