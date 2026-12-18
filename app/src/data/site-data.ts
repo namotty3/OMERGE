@@ -271,7 +271,7 @@ export const upcomingLives: UpcomingLive[] = [
     startTime: "15:00",
     ticketAdvance: "¥3,000+1D(¥600)",
     ticketDoor: "¥3,000+1D(¥600)",
-    detailHref: "https://x.com/omerge_official",
+    detailHref: "https://x.com/omerge_official/status/2132436221406384274?a=lrlaSX3FyL29Y-fC3jI&s=20",
     bandTime: "O'MERGE出演 17:00〜17:40",
     flyers: ["/assets/flyers/20270207/01.jpg"],
   },
