@@ -261,4 +261,18 @@ export interface UpcomingLive {
   flyers?: string[];
 }
 
-export const upcomingLives: UpcomingLive[] = [];
+export const upcomingLives: UpcomingLive[] = [
+  {
+    id: "extreme-2nd-anniversary",
+    title: "西中島EXTREME 2周年祭",
+    date: "2027.02.07",
+    venue: "LIVE HOUSE EXTREME",
+    openTime: "14:20",
+    startTime: "15:00",
+    ticketAdvance: "¥3,000+1D(¥600)",
+    ticketDoor: "¥3,000+1D(¥600)",
+    detailHref: "https://x.com/omerge_official",
+    bandTime: "O'MERGE出演 17:00〜17:40",
+    flyers: ["/assets/flyers/20270207/01.jpg"],
+  },
+];
